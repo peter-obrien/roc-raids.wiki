@@ -3,11 +3,11 @@ This bot supports the concept of a Raid Zone which is an area where raid message
 
 ## Setup
 Here are the commands used to create and updated raid zones.
-* `!setup latitude, longitude` Creates or moves a raid zone for the coordinates provided.
+* `!setup latitude longitude` Creates or moves a raid zone for the coordinates provided.
 * `!radius xxx.x` Changes the radius of the zone. Measured in kilometers. **Default:** 5km
 * `!zone on/off` Toggles if this zone is active and thus if it will receive raid notifications. **Default:** on
-* `!level <comma-separated-integers>` Allows a user specify which raid levels will be sent to the zone. Provide 0 to clear the current configuration. **Default:** all levels
-* `!filter <comma-separated-pokemon-numbers>` Allows a user to specify if particular raid bosses will be filtered into the zone. Generally used when only a subset of a raid level will be sent to the zone. Provide 0 to clear the current configuration. **Default:** all pokemon
+* `!level <space-separated-integers>` Allows a user specify which raid levels will be sent to the zone. Provide 0 to clear the current configuration. **Default:** all levels
+* `!filter <space-separated-pokemon-numbers>` Allows a user to specify if particular raid bosses will be filtered into the zone. Generally used when only a subset of a raid level will be sent to the zone. Provide 0 to clear the current configuration. **Default:** all pokemon
 * `!eggs on/off` Toggles if raid eggs will be sent to this zone. **Default:** on
 * `!monlevels on/off` Toggles if raid levels will be used when filtering 'hatched' raids. Generally used when a zone should only include pokemon numbers configured.
 
