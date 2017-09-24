@@ -4,6 +4,7 @@ This bot supports the concept of a Raid Zone which is an area where raid message
 ## Setup
 Here are the commands used to create and updated raid zones.
 * `!setup latitude longitude` Creates or moves a raid zone for the coordinates provided.
+* `!rename name` Changes the name of the raid zone.
 * `!radius xxx.x` Changes the radius of the zone. Measured in kilometers. **Default:** 5km
 * `!zone on/off` Toggles if this zone is active and thus if it will receive raid notifications. **Default:** on
 * `!level <space-separated-integers>` Allows a user specify which raid levels will be sent to the zone. Provide 0 to clear the current configuration. **Default:** all levels
